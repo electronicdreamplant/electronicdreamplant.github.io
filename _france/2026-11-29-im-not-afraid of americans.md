@@ -91,6 +91,10 @@ But what a market! It covers most of the old town and extends into my favourite 
 
 ![Parc du Champ de Mars at xmas](/img/colmar_xmas_1.jpg)
 
+After the first weekend of opening reports are that it is impossible to park or move around the city due to the increase in tourist numbers for the event. It's something like 2 million over the course of the month.
+
+I'm glad we got in early to experience it as a leisurely stroll rather than be crushed, but still hoping we can take family there when they arrive in a couple of weeks time. 
+
 ### Englisheim music night
 
 ![](/img/englisheim_music.jpg)
