@@ -5,7 +5,16 @@ date: 2026-11-29
 description: November got very social!
 ---
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/LT3cERVRoQo?si=Vz9-myrk5aXv5ecy" title="Bowie; I'm afraid of Americans" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div style="max-width: 560px; width: 100%; margin: 1.5rem 0;">
+  <iframe
+    src="https://www.youtube.com/embed/LT3cERVRoQo?si=Vz9-myrk5aXv5ecy"
+    title="Bowie; I'm afraid of Americans"
+    style="width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; display: block;"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
 
 (Oh David, you were so wrong...)
 
@@ -103,6 +112,6 @@ We love Timothy's bar as we are always made so welcome and it's beginning to be 
 
 There is also a group of English speakers in Colmar that have started to adopt Timothy's Bar as a place to visit on Englisheim night, and that is making it almost a 'don't miss' occasion on a Friday night.
 
-Hélène and Tim decided to invite some acoustic musicians to play recently, and to make it a 'donate what you want' to pay them. And what they got was a HUGE crowd that led to the need for a complex table reservation scheme and some people left standing at the door due to all the seats being taken.
+Hélène and Tim decided to invite some acoustic musicians to play recently, and to make it a 'donate what you want   ' to pay them. And what they got was a HUGE crowd that led to the need for a complex table reservation scheme and some people left standing at the door due to all the seats being taken.
 
 It was a terrific event and there are plans to run it again.  
