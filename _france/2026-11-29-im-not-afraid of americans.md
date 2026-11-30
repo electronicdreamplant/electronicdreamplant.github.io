@@ -93,7 +93,7 @@ But what a market! It covers most of the old town and extends into my favourite 
 
 After the first weekend of opening reports are that it is impossible to park or move around the city due to the increase in tourist numbers for the event. It's something like 2 million over the course of the month.
 
-I'm glad we got in early to experience it as a leisurely stroll rather than be crushed, but still hoping we can take family there when they arrive in a couple of weeks time. 
+I'm glad we got in early to experience it as a leisurely stroll rather than be crushed, but still hoping we can take family there when they arrive in a couple of weeks time.
 
 ### Englisheim music night
 
@@ -103,6 +103,6 @@ We love Timothy's bar as we are always made so welcome and it's beginning to be 
 
 There is also a group of English speakers in Colmar that have started to adopt Timothy's Bar as a place to visit on Englisheim night, and that is making it almost a 'don't miss' occasion on a Friday night.
 
-Hélène and Tim decided to invite some acoustic musicians to play recently, and to make it a 'donate what you want' to pay them. And what they got was a HUGE crowd that led to the need for a complex table reservation scheme and some people standing at the door.
+Hélène and Tim decided to invite some acoustic musicians to play recently, and to make it a 'donate what you want' to pay them. And what they got was a HUGE crowd that led to the need for a complex table reservation scheme and some people left standing at the door due to all the seats being taken.
 
 It was a terrific event and there are plans to run it again.  
