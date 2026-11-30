@@ -5,7 +5,7 @@ date: 2026-11-29
 description: November got very social!
 ---
 
-<div style="max-width: 560px; width: 100%; margin: 1.5rem 0;">
+<div style="max-width: 800px; width: 100%; margin: 1.5rem 0;">
   <iframe
     src="https://www.youtube.com/embed/LT3cERVRoQo?si=Vz9-myrk5aXv5ecy"
     title="Bowie; I'm afraid of Americans"
